@@ -1,5 +1,5 @@
 {
-    "version": "2026.3.1-263.8311.214",
+    "version": "2026.3.2-263.9005.82",
     "description": "GoLand. Cross-Platform, Clever IDE to Go by JetBrains.",
     "homepage": "https://www.jetbrains.com/goland/",
     "license": {
@@ -7,11 +7,11 @@
         "url": "https://www.jetbrains.com/store/license.html"
     },
     "url": [
-        "https://download.jetbrains.com/go/goland-2026.3.1.exe#/cosi.7z",
+        "https://download.jetbrains.com/go/goland-2026.3.2.exe#/cosi.7z",
         "https://raw.githubusercontent.com/DestinyHunter/scoop-app/main/scripts/portable.ps1"
     ],
     "hash": [
-        "78850c24faff0b6b4192b9c468c8afcb0c60e8c85a5fbc25412a21f14f71f1c4",
+        "f0d34a4edcf943167b9f958f8e68c247b8feb748c579c42e3495228b828b4d56",
         "5b43fc8a57d7d8d519071a50849a5db92c90ecdf56b64ac57f15fdae5b4f0572"
     ],
     "extract_to": "IDE",
